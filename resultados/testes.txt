@@ -1,0 +1,13 @@
+test_criptografia_mensagem (test_simulacoes.TesteLaboratorio.test_criptografia_mensagem) ... ok
+test_evento_normal (test_simulacoes.TesteLaboratorio.test_evento_normal) ... ok
+test_eventos_predefinidos (test_simulacoes.TesteLaboratorio.test_eventos_predefinidos) ... ok
+test_indisponibilidade_apenas_estados (test_simulacoes.TesteLaboratorio.test_indisponibilidade_apenas_estados) ... ok
+test_matriz_confusao (test_simulacoes.TesteLaboratorio.test_matriz_confusao) ... ok
+test_regra_captura (test_simulacoes.TesteLaboratorio.test_regra_captura) ... ok
+test_regra_impacto (test_simulacoes.TesteLaboratorio.test_regra_impacto) ... ok
+test_restauracao_modelo (test_simulacoes.TesteLaboratorio.test_restauracao_modelo) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

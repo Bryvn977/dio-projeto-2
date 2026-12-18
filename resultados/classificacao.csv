@@ -1,0 +1,7 @@
+cenario,esperado,classificado,regras,avaliacao
+Impacto de disponibilidade,suspeito,suspeito,impacto_disponibilidade,VP
+Captura e tentativa de saida,suspeito,suspeito,risco_captura_dados,VP
+Backup autorizado,normal,normal,nenhuma,VN
+Editor de texto autorizado,normal,normal,nenhuma,VN
+Manutencao com aviso de teste,normal,suspeito,impacto_disponibilidade,FP
+Captura suspeita com sinais incompletos,suspeito,normal,nenhuma,FN

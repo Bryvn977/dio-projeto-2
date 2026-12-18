@@ -1,0 +1,10 @@
+LABORATORIO DIDATICO OFFLINE
+Criptografia de mensagem fixa em memoria:
+  mensagem_cifrada_diferente: OK
+  mensagem_recuperada: OK
+  chave_incorreta_rejeitada: OK
+Disponibilidade simulada: 3 registros, 3 recuperados
+Eventos de teclado predefinidos: 4; nenhuma captura real ou envio.
+Cenarios de deteccao: 6
+VP=2; VN=2; FP=1; FN=1
+Acuracia no conjunto ficticio: 66.7%

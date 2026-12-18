@@ -1,0 +1,8 @@
+[
+  {"nome": "Impacto de disponibilidade", "suspeito": true, "eventos": ["alteracoes_simuladas", "alteracoes_simuladas", "alteracoes_simuladas", "aviso_incidente"]},
+  {"nome": "Captura e tentativa de saida", "suspeito": true, "eventos": ["entrada_suspeita_simulada", "registro_simulado", "saida_simulada"]},
+  {"nome": "Backup autorizado", "suspeito": false, "eventos": ["alteracoes_simuladas", "alteracoes_simuladas", "alteracoes_simuladas"]},
+  {"nome": "Editor de texto autorizado", "suspeito": false, "eventos": ["entrada_normal", "registro_simulado"]},
+  {"nome": "Manutencao com aviso de teste", "suspeito": false, "eventos": ["alteracoes_simuladas", "alteracoes_simuladas", "alteracoes_simuladas", "aviso_incidente"]},
+  {"nome": "Captura suspeita com sinais incompletos", "suspeito": true, "eventos": ["entrada_suspeita_simulada"]}
+]

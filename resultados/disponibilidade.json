@@ -1,0 +1,18 @@
+{
+  "antes": {
+    "documento_demo": "disponivel",
+    "relatorio_demo": "disponivel",
+    "foto_demo": "disponivel"
+  },
+  "incidente": {
+    "documento_demo": "indisponivel (simulado)",
+    "relatorio_demo": "indisponivel (simulado)",
+    "foto_demo": "indisponivel (simulado)"
+  },
+  "depois": {
+    "documento_demo": "disponivel",
+    "relatorio_demo": "disponivel",
+    "foto_demo": "disponivel"
+  },
+  "aviso": "SIMULACAO: dados ficticios indisponiveis; acione a equipe de seguranca. Nenhum pagamento solicitado."
+}
